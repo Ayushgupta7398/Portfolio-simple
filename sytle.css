@@ -1,0 +1,183 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI;
+}
+
+body{
+
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:white;
+
+}
+
+/* Navbar */
+
+nav{
+
+display:flex;
+justify-content:space-between;
+padding:20px 10%;
+background:rgba(0,0,0,0.4);
+backdrop-filter:blur(10px);
+
+}
+
+.logo span{
+
+color:#00e5ff;
+
+}
+
+nav ul{
+
+display:flex;
+list-style:none;
+
+}
+
+nav ul li{
+
+margin-left:25px;
+
+}
+
+nav ul li a{
+
+text-decoration:none;
+color:white;
+
+}
+
+/* Hero */
+
+.hero{
+
+display:flex;
+align-items:center;
+justify-content:space-around;
+height:90vh;
+
+}
+
+.hero img{
+
+width:260px;
+border-radius:50%;
+box-shadow:0 0 30px #00e5ff;
+
+}
+
+.hero span{
+
+color:#00e5ff;
+
+}
+
+/* Button */
+
+.btn{
+
+background:#00e5ff;
+padding:10px 25px;
+border-radius:25px;
+text-decoration:none;
+color:black;
+margin-top:20px;
+display:inline-block;
+
+}
+
+/* Sections */
+
+section{
+
+padding:80px 10%;
+
+}
+
+/* Skills */
+
+.skill-container{
+
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+
+}
+
+.skill{
+
+background:#00e5ff;
+color:black;
+padding:10px 20px;
+border-radius:20px;
+
+
+}
+
+/* Projects */
+
+.projects{
+
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+
+}
+
+.card{
+
+background:rgba(255,255,255,0.1);
+padding:25px;
+border-radius:15px;
+backdrop-filter:blur(10px);
+width:250px;
+
+}
+
+/* Contact */
+
+form{
+
+max-width:400px;
+display:flex;
+flex-direction:column;
+
+}
+
+input,textarea{
+
+margin:10px 0;
+padding:10px;
+border:none;
+border-radius:5px;
+
+}
+
+button{
+
+background:#00e5ff;
+border:none;
+padding:10px;
+cursor:pointer;
+
+}
+
+/* Footer */
+
+footer{
+
+text-align:center;
+padding:40px;
+
+}
+
+.social a{
+
+color:white;
+font-size:22px;
+margin:10px;
+
+}
